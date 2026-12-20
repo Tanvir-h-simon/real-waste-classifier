@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environment and IDE
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Dataset (download it yourself, see README)
+data/
+
+# Gradio temporary files
+.gradio/
